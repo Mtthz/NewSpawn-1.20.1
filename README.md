@@ -10,7 +10,7 @@ Looking for the 1.12.2 version? It lives in [NewSpawn-OreSpawn-Remade-](https://
 ## What's inside
 
 - **Creatures and bosses from OreSpawn**: T-Rex, Kraken, Mobzilla, The King, The Queen, giant dragons and many more. Fossil blocks hatch into creature eggs.
-- **Dimensions**: Utopia, Mining, VillageMania, Islands, Crystal and Chaos, plus the new **Hydra Islands**.
+- **Dimensions**: Utopia, Mining, VillageMania, Islands, Crystal and Chaos, the **Dark Island** (home of the Nightmare Queen, reached through the Inverted Ritual) and the new **Hydra Islands**.
 - **Armor, tools and weapons**, including the Big Bertha and the Royal Guardian gear.
 - **Tameable pets and mounts**, including the Gamma Metroid and the new Sky Dragon.
 - **/newspawn menu (O key)**: bestiary, tameables, your pets and a **Settings** tab (particles, special effects, damage numbers, panel sizes, flight camera and more).
