@@ -1,0 +1,8 @@
+{
+  "_leia": "Aviso de atualizacao do NewSpawn. O mod le este arquivo do GitHub quando o jogador entra no mundo. Ao lancar uma versao nova, troque 'ultima_versao' (so o numero, sem 'Beta') e, se quiser, o texto. {versao} = versao nova, {atual} = versao do jogador. Cores com & (ex.: &6 dourado, &e amarelo, &a verde, &7 cinza, &n sublinhado).",
+  "ultima_versao": "1.02.7",
+  "link": "https://www.curseforge.com/minecraft/mc-mods/newspawn-orespawn-extended-edition/files/all?page=1&pageSize=20&showAlphaFiles=hide",
+  "mensagem": "&6[NewSpawn] &eVersão {versao} disponível! &7(você está na {atual})",
+  "botao": "&a&n[Clique aqui para baixar]",
+  "dica_do_botao": "Abrir a página do NewSpawn no CurseForge"
+}
